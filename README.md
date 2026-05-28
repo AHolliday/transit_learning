@@ -61,14 +61,20 @@ https://www.cim.mcgill.ca/~mrl/projs/transit_learning/ppo_2025
 
 # Citation
 
-If you make use of this code for academic work, please cite our associated conference paper, "Augmenting Transit Network Design Algorithms with Deep Learning":
+If you make use of this code for academic work, please cite our associated journal paper, "Learning heuristics for transit network design and improvement with deep reinforcement learning":
 
 ```
-@inproceedings{holliday2024autonomous,
-    author = {Holliday, Andrew and Dudek, Gregory},
-    title = {A Neural-Evolutionary Algorithm for Autonomous Transit Network Design},
-    year = {2024},
-    booktitle = {presented at 2024 IEEE International Conference on Robotics and Automation (ICRA)},
-    organization = {IEEE}
+@article{Holliday31122025,
+  author = {Holliday, Andrew and El-Geneidy, Ahmed and Dudek, Gregory},
+  title = {Learning heuristics for transit network design and improvement with deep reinforcement learning},
+  journal = {Transportmetrica B: Transport Dynamics},
+  volume = {13},
+  number = {1},
+  pages = {2561863},
+  year = {2025},
+  publisher = {Taylor \& Francis},
+  doi = {10.1080/21680566.2025.2561863},
+  url = {https://doi.org/10.1080/21680566.2025.2561863},
+  eprint = {https://doi.org/10.1080/21680566.2025.2561863},
 }
 ```
